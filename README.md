@@ -1,6 +1,6 @@
 # Power-BI-
 Power BI projects and practice works completed during my Data Analytics learning journey.
-# Power BI Projects
+
 
 ## About This Repository
 This repository contains my Power BI practice works, assignments, and projects completed during my Data Analytics learning journey.
